@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>医療・福祉資格クイズ</title>
+<meta name="description" content="登録販売者・調剤薬局事務・医療事務・看護師・介護福祉士の資格対策クイズ">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1 id="pageTitle">医療・福祉資格クイズ</h1>
+  <p id="pageDesc">好きな資格を選んで挑戦しよう</p>
+</header>
+
+<nav id="quizList"></nav>
+
+<main>
+  <section class="quiz-box">
+    <div class="status">
+      <span id="counter">1 / 50</span>
+      <span id="score">スコア: 0</span>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <h2 id="question">読み込み中...</h2>
+
+    <div id="choices"></div>
+
+    <p id="result"></p>
+  </section>
+
+  <aside class="ad-box">
+    <p>スポンサーリンク</p>
+
+    <script async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8398161859137802"
+      crossorigin="anonymous"></script>
+
+    <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-8398161859137802"
+      data-ad-slot="5599163841"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </aside>
+</main>
+
+<script src="data/tourokuhanbaisha.js"></script>
+<script src="data/chozai.js"></script>
+<script src="data/iryoujimu.js"></script>
+<script src="data/kangoshi.js"></script>
+<script src="data/kaigo.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
